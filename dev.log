@@ -1,0 +1,37 @@
+
+> mini-lead-distribution-system@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 4.7s
+ ○ Compiling / ...
+ ✓ Compiled / in 8.1s (510 modules)
+ GET / 200 in 8475ms
+ ○ Compiling /request-service ...
+ ✓ Compiled /request-service in 6.8s (514 modules)
+ GET /request-service 200 in 7074ms
+ ✓ Compiled /dashboard in 332ms (507 modules)
+ GET /dashboard 200 in 464ms
+ ✓ Compiled /test-tools in 255ms (514 modules)
+ GET /test-tools 200 in 384ms
+ ✓ Compiled /api/dashboard in 435ms (311 modules)
+ GET /api/dashboard 200 in 4009ms
+ ✓ Compiled /api/leads in 347ms (318 modules)
+ POST /api/leads 201 in 1172ms
+ POST /api/leads 201 in 662ms
+ POST /api/leads 201 in 630ms
+ POST /api/leads 409 in 198ms
+ ✓ Compiled /api/providers in 188ms (320 modules)
+ GET /api/providers 200 in 436ms
+ ✓ Compiled /api/webhook/reset-quota in 181ms (322 modules)
+ POST /api/webhook/reset-quota 200 in 640ms
+ POST /api/webhook/reset-quota 200 in 181ms
+ GET /api/providers 200 in 225ms
+ ✓ Compiled /api/test/generate-leads in 222ms (324 modules)
+ POST /api/test/generate-leads 200 in 5915ms
+ GET /api/dashboard 200 in 249ms
+[?25h
